@@ -20,7 +20,22 @@ const projects = [
         Image: { Crud },
         Link: "https://crud-mern-blue.vercel.app/",
     },
-    
+      {
+        id: "3",
+        Name: "Flixcom TV & Movies (Angular)",
+        Technologies: "Angular, NodeJS, Express, Bootstrap,API",
+        Description: "Flixcom TV & Movies is a web application built with Angular for the front-end, and Node.js with Express.js for the back-end. It allows users to browse and view movies and TV shows.",
+        Image: { Flixcom },
+        Link: "https://flixcomshow.netlify.app/",
+    },
+      {
+        id: "4",
+        Name: "Expense Management (PHP)",
+        Technologies: "PHP,HTML,CSS,JS, Bootstrap",
+        Description: "Expense Management System using PHP, HTML, CSS, JavaScript, MySQL, and JWT",
+        Image: { Expense },
+        Link: "",
+    },
 ]
 
 export default projects;
