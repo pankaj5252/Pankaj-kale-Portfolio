@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import PageNotFound from './components/PageNotFound';
 import Home from './components/Home';
 import Footer from './components/Footer';
@@ -43,6 +44,7 @@ function App() {
         </Routes>
         <Footer />
       </Router>
+      <SpeedInsights />
     </>
   );
 }

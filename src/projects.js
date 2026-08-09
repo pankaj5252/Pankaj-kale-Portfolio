@@ -2,6 +2,9 @@ import Amazon from "./assets/projects/Amazon.png"
 import Crud from "./assets/projects/Crud.png"
 import Weather from "./assets/projects/Weather.png"
 import Portfolio from "./assets/projects/Portfolio.png"
+// Using Portfolio as placeholder for missing images
+const Flixcom = Portfolio;
+const Expense = Portfolio;
 
 const projects = [
     {
